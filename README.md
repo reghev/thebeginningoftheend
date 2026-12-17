@@ -6,6 +6,10 @@ I built it using HTML and CSS using tailwinds whatever its called library or css
 
 I think ill lose the domain in the next year because they usually cost a ton to renew
 
+No dependencies required, just regular html and maybe a coding editor if you wanna live life on the edge
+
+
+
 
 
 
